@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · java精品项目-基于ssm的宠物医院商城系统**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/08.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/08.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -20,7 +19,7 @@
 <p>本项目名为“基于ssm的宠物医院商城系统”，旨在构建一个集宠物医疗服务与商品销售于一体的综合性管理平台。系统核心功能涵盖宠物医院的日常业务管理及商城模块，通过整合Spring Boot、MyBatis及Thymeleaf技术栈，实现前后端分离架构下的数据交互与页面渲染。该项目主要面向宠物医院管理人员及运营人员，解决传统线下管理模式中信息分散、效率低下的问题。技术架构上，后端采用Spring Boot作为基础框架，结合Druid连接池优化数据库访问性能，利用Shiro进行安全控制，前端使用Thymeleaf模板引擎生成动态页面。尽管元数据显示无独立的前台或后台路由配置，但根据“系统运行界面”截图及“宠物医院商城”的业务属性，系统实际包含用户浏览、购买及管理维护等完整业务流程，适用于中小型宠物医疗机构的数字化升级场景。</p>
 <h2>技术架构</h2>
 <p>本项目采用典型的Java Web分层架构，以Spring Boot为核心容器，简化了配置管理并提升了开发效率。持久层选用MyBatis框架，配合mysql-connector-java驱动连接MySQL数据库，实现了SQL语句与代码解耦，便于复杂查询的管理与维护。数据库连接池采用Alibaba Druid，不仅提供高效的连接复用机制，还具备强大的监控统计功能，有助于排查性能瓶颈。安全层面集成Apache Shiro（shiro-core, shiro-spring），负责身份认证与授权管理，确保系统访问的安全性。视图层基于Thymeleaf模板引擎，支持服务端渲染，能够灵活处理动态数据展示。整体架构遵循MVC设计模式，Controller层接收请求，Service层处理业务逻辑，Dao层执行数据操作，各层职责清晰，易于扩展和维护。</p>
-<p><a href="https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h2>功能模块</h2>
 <p>根据项目名称“宠物医院商城系统”及提供的六张系统运行界面截图，虽然未明确划分前台与后台路由，但系统功能必然围绕宠物医疗与商品交易展开。现有信息无法确定具体的菜单结构，但基于SSM架构及商城系统的通用逻辑，推测其核心功能模块如下：</p>
 <ol>
@@ -57,17 +56,17 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>系统运行界面1</h4>
-<p><a href="https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="系统运行界面1"></a></p>
+<p><img src="images/02.jpg" alt="系统运行界面1"></p>
 <h4>系统运行界面2</h4>
-<p><a href="https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="系统运行界面2"></a></p>
+<p><img src="images/03.jpg" alt="系统运行界面2"></p>
 <h4>系统运行界面3</h4>
-<p><a href="https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="系统运行界面3"></a></p>
+<p><img src="images/04.jpg" alt="系统运行界面3"></p>
 <h4>系统运行界面4</h4>
-<p><a href="https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="系统运行界面4"></a></p>
+<p><img src="images/05.jpg" alt="系统运行界面4"></p>
 <h4>系统运行界面5</h4>
-<p><a href="https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="系统运行界面5"></a></p>
+<p><img src="images/06.jpg" alt="系统运行界面5"></p>
 <h4>系统运行界面6</h4>
-<p><a href="https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="系统运行界面6"></a></p>
+<p><img src="images/07.jpg" alt="系统运行界面6"></p>
 
 ---
 
@@ -76,9 +75,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | java精品项目-基于ssm的宠物医院商城系统 |
-| 运行截图 | 本文 7 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github](https://geekcode.top/archives/java%E7%B2%BE%E5%93%81%E9%A1%B9%E7%9B%AE-%E5%9F%BA%E4%BA%8Essm%E7%9A%84%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E5%95%86%E5%9F%8E%E7%B3%BB%E7%BB%9F?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 7 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
